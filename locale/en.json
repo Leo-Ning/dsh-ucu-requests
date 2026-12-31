@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "UCU requests",
+    "description": "Starts the local UCU requests bridge, shows pending UCU request cards in DSH, and returns button choices and (when an action requires it) the password to UCU. Requires UCU to be installed and running. Passwords are never saved or logged. Includes automatic dialog screenshots, system notifications and tap haptics, auto-handling notices and a DSH-only filter setting. Answers work only over local loopback or direct DSH HTTPS; DSH never performs the click or typing itself.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "UCU 请求接入",
+    "description": "在本机启动 UCU requests 桥接，在 DSH 中显示待处理的 UCU 请求卡片，并把按钮选择与（动作要求的）密码回传给 UCU；密码不保存、不写日志。需先安装并运行 UCU。支持自动显示弹窗截图、系统通知与点击震动、自动处理提示与“仅显示 DSH 来源”设置；仅本机回环或 DSH 直连 HTTPS 可提交；实际点击和输入始终由 UCU 在 Mac 上完成。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

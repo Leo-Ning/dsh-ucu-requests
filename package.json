@@ -1,0 +1,64 @@
+{
+  "name": "dsh-ucu-requests",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DeepSeek Harness plugin that shows UCU requests in DSH and sends your chosen actions and required passwords back to UCU. Requires UCU.",
+  "license": "MIT",
+  "author": "Leo-Ning",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "ucu",
+    "macos",
+    "computer-use",
+    "requests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leo-Ning/dsh-ucu-requests.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Leo-Ning/dsh-ucu-requests/issues"
+  },
+  "homepage": "https://github.com/Leo-Ning/dsh-ucu-requests#readme",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./typert": "./typert.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "typert.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
